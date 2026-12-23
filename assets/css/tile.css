@@ -1,0 +1,724 @@
+/* Variation Tiles – tile with pieces (ADR-022). Base look = Minimal; --variant-studio-accent comes from the settings (validated hex). */
+.variant-studio-tile-wrap[hidden] {
+	display: none;
+}
+
+/* The tile drives the native form while the script runs; without the script nothing here applies (E14). */
+form.variant-studio-tile-active table.variations,
+form.variant-studio-tile-active .single_variation_wrap {
+	display: none !important;
+}
+
+.variant-studio-tile-wrap {
+	--variant-studio-accent-soft: color-mix(in srgb, var(--variant-studio-accent, #c8a98a) 10%, #fff);
+	margin: 0 0 1em;
+	clear: both;
+}
+
+.variant-studio-tile__title {
+	margin: 6px 0 12px;
+	text-align: center;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.variant-studio-tile {
+	padding: 18px 18px 12px;
+	border: 2px solid var(--variant-studio-accent, #c8a98a);
+	border-radius: 14px;
+	box-shadow: 0 0 0 3px #fff, 0 0 0 4px var(--variant-studio-accent, #c8a98a);
+	background: #fff;
+	color: #1d2327;
+}
+
+.variant-studio-tile__head {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	gap: 12px;
+	margin-bottom: 12px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid #eee;
+}
+
+.variant-studio-tile__qty-label {
+	font-weight: 600;
+}
+
+.variant-studio-tile__stepper {
+	display: inline-flex;
+	align-items: center;
+	margin-left: 8px;
+	border: 1px solid #ddd;
+	border-radius: 20px;
+	vertical-align: middle;
+}
+
+.variant-studio-tile .variant-studio-tile__stepper button {
+	width: 32px;
+	min-height: 32px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	font-size: 16px;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.variant-studio-tile .variant-studio-tile__stepper button:disabled {
+	opacity: 0.35;
+	cursor: default;
+}
+
+.variant-studio-tile__qty {
+	min-width: 18px;
+	text-align: center;
+	font-weight: 600;
+}
+
+.variant-studio-tile__sub {
+	display: block;
+	color: #757575;
+	font-size: 12px;
+}
+
+.variant-studio-tile__price {
+	text-align: right;
+}
+
+.variant-studio-tile__regular {
+	display: block;
+	color: #999;
+	font-size: 13px;
+}
+
+.variant-studio-tile__sum {
+	font-size: 20px;
+}
+
+.variant-studio-tile__hint {
+	margin: 0 0 8px;
+	color: #757575;
+	font-size: 13px;
+}
+
+.variant-studio-tile__row {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0 0 10px;
+}
+
+.variant-studio-tile__n {
+	flex: 0 0 26px;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.variant-studio-tile__fields {
+	display: flex;
+	flex: 1;
+	gap: 8px;
+	min-width: 0;
+}
+
+.variant-studio-tile__field-box {
+	position: relative;
+	flex: 1;
+	min-width: 0;
+}
+
+.variant-studio-tile .variant-studio-tile__field {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	width: 100%;
+	min-height: 48px;
+	margin: 0;
+	padding: 5px 12px 6px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+	color: inherit;
+	font: inherit;
+	text-align: left;
+	text-transform: none;
+	letter-spacing: normal;
+	cursor: pointer;
+}
+
+.variant-studio-tile .variant-studio-tile__field:hover,
+.variant-studio-tile .variant-studio-tile__field[aria-expanded="true"] {
+	border-color: var(--variant-studio-accent, #c8a98a);
+}
+
+.variant-studio-tile .variant-studio-tile__field:disabled {
+	background: #f6f7f7;
+	color: #8c8f94;
+	cursor: not-allowed;
+}
+
+.variant-studio-tile__thumb {
+	flex: 0 0 34px;
+	width: 34px;
+	height: 34px;
+	border-radius: 5px;
+	object-fit: cover;
+}
+
+.variant-studio-tile__field-text {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.variant-studio-tile__field-text small {
+	display: block;
+	color: #757575;
+	font-size: 11px;
+	line-height: 1.2;
+}
+
+.variant-studio-tile__field-text span {
+	display: block;
+	overflow: hidden;
+	font-size: 15px;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+.variant-studio-tile__caret {
+	margin-left: auto;
+	color: #999;
+}
+
+.variant-studio-tile__list {
+	position: absolute;
+	top: calc(100% + 4px);
+	right: 0;
+	left: 0;
+	z-index: 50;
+	min-width: 220px;
+	max-height: 320px;
+	overflow: auto;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.variant-studio-tile__option {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	min-height: 44px;
+	padding: 6px 10px;
+	cursor: pointer;
+}
+
+.variant-studio-tile__option:hover,
+.variant-studio-tile__option:focus,
+.variant-studio-tile__option[aria-selected="true"] {
+	outline: none;
+	background: var(--variant-studio-accent-soft, #f6f1ec);
+}
+
+.variant-studio-tile__option:focus-visible {
+	box-shadow: inset 0 0 0 2px var(--variant-studio-accent, #c8a98a);
+}
+
+.variant-studio-tile__option[aria-disabled="true"] {
+	color: #a7aaad;
+	text-decoration: line-through;
+	cursor: not-allowed;
+}
+
+.variant-studio-tile__option img {
+	flex: 0 0 40px;
+	width: 40px;
+	height: 40px;
+	border-radius: 5px;
+	object-fit: cover;
+}
+
+.variant-studio-tile .variant-studio-tile__remove {
+	flex: 0 0 32px;
+	min-height: 32px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: #999;
+	font-size: 18px;
+	cursor: pointer;
+}
+
+.variant-studio-tile .variant-studio-tile__more {
+	display: block;
+	width: 100%;
+	margin: 4px 0 6px;
+	padding: 10px;
+	border: 1px dashed var(--variant-studio-accent, #c8a98a);
+	border-radius: 8px;
+	background: var(--variant-studio-accent-soft, #fbf8f5);
+	color: #6b5440;
+	font: inherit;
+	font-size: 14px;
+	text-transform: none;
+	cursor: pointer;
+}
+
+.variant-studio-tile .variant-studio-tile__more:disabled {
+	opacity: 0.45;
+	cursor: not-allowed;
+}
+
+.variant-studio-tile-wrap .variant-studio-tile__cta {
+	display: block;
+	width: 100%;
+	min-height: 52px;
+	margin-top: 14px;
+	font-weight: 600;
+}
+
+.variant-studio-tile-wrap .variant-studio-tile__cta--accent {
+	border: 0;
+	border-radius: 6px;
+	background: var(--variant-studio-accent, #c8a98a);
+	color: #fff;
+}
+
+.variant-studio-tile-wrap .variant-studio-tile__cta:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.variant-studio-tile__msg {
+	margin: 8px 0;
+	color: #757575;
+	font-size: 13px;
+	text-align: center;
+}
+
+.variant-studio-tile .variant-studio-tile__field:focus-visible,
+.variant-studio-tile button:focus-visible,
+.variant-studio-tile-wrap .variant-studio-tile__cta:focus-visible {
+	outline: 2px solid var(--variant-studio-accent, #c8a98a);
+	outline-offset: 2px;
+}
+
+/* Bottom sheet on phones (up to 768 px). Appended to body by the script; modal dialog. */
+html.variant-studio-sheet-open,
+html.variant-studio-sheet-open body {
+	overflow: hidden;
+}
+
+.variant-studio-sheet-bg {
+	position: fixed;
+	inset: 0;
+	z-index: 100000;
+	background: rgba(0, 0, 0, 0.45);
+}
+
+.variant-studio-sheet {
+	position: fixed;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	z-index: 100001;
+	box-sizing: border-box;
+	max-height: 82vh;
+	overflow: auto;
+	overscroll-behavior: contain;
+	padding: 16px 14px calc(20px + env(safe-area-inset-bottom, 0px));
+	border-radius: 18px 18px 0 0;
+	background: #fff;
+	color: #1d2327;
+	font-size: 15px;
+	line-height: 1.5;
+	transform: translateY(100%);
+	transition: transform 0.25s ease;
+}
+
+.variant-studio-sheet.is-open {
+	transform: none;
+}
+
+.variant-studio-sheet:focus {
+	outline: none;
+}
+
+.variant-studio-sheet__head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+	margin: 0 0 14px;
+}
+
+.variant-studio-sheet .variant-studio-sheet__title {
+	margin: 0;
+	font-size: 18px;
+	line-height: 1.3;
+}
+
+.variant-studio-sheet__title small {
+	color: #757575;
+	font-size: 14px;
+	font-weight: 400;
+}
+
+.variant-studio-sheet .variant-studio-sheet__close {
+	flex: 0 0 40px;
+	width: 40px;
+	height: 40px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: #f2f2f3;
+	color: inherit;
+	font-size: 18px;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.variant-studio-sheet .variant-studio-sheet__back {
+	display: inline-block;
+	margin: 0 0 10px;
+	padding: 6px 0;
+	border: 0;
+	background: none;
+	color: #6b5440;
+	font: inherit;
+	font-size: 14px;
+	text-transform: none;
+	letter-spacing: normal;
+	cursor: pointer;
+}
+
+.variant-studio-sheet__grid,
+.variant-studio-sheet__buttons {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 10px;
+}
+
+.variant-studio-sheet .variant-studio-sheet__option {
+	min-height: 44px;
+	margin: 0;
+	border: 1px solid #e3e3e3;
+	border-radius: 10px;
+	background: #fff;
+	color: inherit;
+	font: inherit;
+	font-size: 13px;
+	text-transform: none;
+	letter-spacing: normal;
+	cursor: pointer;
+}
+
+.variant-studio-sheet__buttons .variant-studio-sheet__option {
+	min-width: 0;
+	padding: 12px 6px;
+	overflow-wrap: anywhere;
+}
+
+.variant-studio-sheet__grid .variant-studio-sheet__option {
+	display: block;
+	width: 100%;
+	padding: 6px 6px 10px;
+	text-align: center;
+}
+
+.variant-studio-sheet__grid img,
+.variant-studio-sheet__noimg {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 1;
+	margin-bottom: 8px;
+	border-radius: 6px;
+	object-fit: cover;
+}
+
+.variant-studio-sheet__noimg {
+	background: #f0f0f1;
+}
+
+.variant-studio-sheet__name {
+	display: block;
+	overflow-wrap: anywhere;
+}
+
+.variant-studio-sheet .variant-studio-sheet__option[aria-pressed="true"] {
+	border: 2px solid var(--variant-studio-accent, #c8a98a);
+	background: color-mix(in srgb, var(--variant-studio-accent, #c8a98a) 10%, #fff);
+}
+
+.variant-studio-sheet .variant-studio-sheet__option:disabled {
+	color: #a7aaad;
+	text-decoration: line-through;
+	cursor: not-allowed;
+	opacity: 0.6;
+}
+
+.variant-studio-sheet button:focus-visible {
+	outline: 2px solid var(--variant-studio-accent, #c8a98a);
+	outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.variant-studio-sheet {
+		transition: none;
+	}
+}
+
+/*
+ * Tile styles (ADR-027). Same HTML, CSS only: the wrap and the phone sheet root carry variant-studio-tile--{id}.
+ * Minimal = the base rules above. The theme button (default) keeps the theme look in every style;
+ * only the accent button follows the tile style. Text in the accent colour uses a darker mix for contrast.
+ */
+
+/* ---------- Modern: accent-tinted card, pill fields, accent stepper. ---------- */
+.variant-studio-tile--modern {
+	--variant-studio-accent-soft: #f9f5f1;
+	--variant-studio-accent-text: #6b5440;
+}
+
+.variant-studio-tile--classic {
+	--variant-studio-accent-text: #6b5440;
+}
+
+@supports (color: color-mix(in srgb, #000 50%, #fff)) {
+	.variant-studio-tile--modern {
+		--variant-studio-accent-soft: color-mix(in srgb, var(--variant-studio-accent, #c8a98a) 12%, #fff);
+	}
+
+	.variant-studio-tile--modern,
+	.variant-studio-tile--classic {
+		--variant-studio-accent-text: color-mix(in srgb, var(--variant-studio-accent, #c8a98a) 55%, #000);
+	}
+}
+
+/* Focus ring in the darker accent mix (readable on white and on the tint). */
+.variant-studio-tile--modern .variant-studio-tile button:focus-visible,
+.variant-studio-tile--modern .variant-studio-tile__cta:focus-visible,
+.variant-studio-tile--modern .variant-studio-sheet button:focus-visible,
+.variant-studio-tile--classic .variant-studio-tile button:focus-visible,
+.variant-studio-tile--classic .variant-studio-tile__cta:focus-visible,
+.variant-studio-tile--classic .variant-studio-sheet button:focus-visible {
+	outline-color: var(--variant-studio-accent-text, #6b5440);
+}
+
+.variant-studio-tile--modern .variant-studio-tile__option:focus-visible,
+.variant-studio-tile--classic .variant-studio-tile__option:focus-visible {
+	box-shadow: inset 0 0 0 2px var(--variant-studio-accent-text, #6b5440);
+}
+
+.variant-studio-tile--modern .variant-studio-tile {
+	padding: 20px;
+	border: 0;
+	border-radius: 20px;
+	box-shadow: none;
+	background: var(--variant-studio-accent-soft, #f9f5f1);
+}
+
+.variant-studio-tile--modern .variant-studio-tile__head {
+	margin-bottom: 14px;
+	padding: 12px 14px;
+	border-bottom: 0;
+	border-radius: 14px;
+	background: #fff;
+}
+
+.variant-studio-tile--modern .variant-studio-tile__stepper {
+	border: 0;
+	background: var(--variant-studio-accent-text, #6b5440);
+	color: #fff;
+}
+
+.variant-studio-tile--modern .variant-studio-tile__n {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 26px;
+	border-radius: 50%;
+	background: #fff;
+	font-size: 12px;
+}
+
+.variant-studio-tile--modern .variant-studio-tile__field {
+	padding-inline-start: 6px;
+	border: 0;
+	border-radius: 999px;
+	box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+.variant-studio-tile--modern .variant-studio-tile__field:hover,
+.variant-studio-tile--modern .variant-studio-tile__field[aria-expanded="true"] {
+	box-shadow: 0 0 0 2px var(--variant-studio-accent-text, #6b5440);
+}
+
+.variant-studio-tile--modern .variant-studio-tile__field:disabled {
+	box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+
+.variant-studio-tile--modern .variant-studio-tile__thumb,
+.variant-studio-tile--modern .variant-studio-tile__option img {
+	border-radius: 50%;
+}
+
+.variant-studio-tile--modern .variant-studio-tile__list {
+	border-radius: 14px;
+}
+
+.variant-studio-tile--modern .variant-studio-tile__more {
+	border: 0;
+	border-radius: 999px;
+	background: #fff;
+	color: var(--variant-studio-accent-text, #6b5440);
+	font-weight: 600;
+}
+
+.variant-studio-tile--modern .variant-studio-tile__cta--accent {
+	border-radius: 999px;
+}
+
+.variant-studio-tile--modern .variant-studio-sheet {
+	border-radius: 24px 24px 0 0;
+}
+
+.variant-studio-tile--modern .variant-studio-sheet__close {
+	border: 0;
+	background: var(--variant-studio-accent-soft, #f9f5f1);
+}
+
+.variant-studio-tile--modern .variant-studio-sheet__back {
+	color: var(--variant-studio-accent-text, #6b5440);
+	font-weight: 600;
+}
+
+.variant-studio-tile--modern .variant-studio-sheet__buttons .variant-studio-sheet__option {
+	border-radius: 999px;
+}
+
+.variant-studio-tile--modern .variant-studio-sheet__grid .variant-studio-sheet__option {
+	border-radius: 16px;
+}
+
+.variant-studio-tile--modern .variant-studio-sheet__grid img,
+.variant-studio-tile--modern .variant-studio-sheet__noimg {
+	border-radius: 12px;
+}
+
+.variant-studio-tile--modern .variant-studio-sheet__option[aria-pressed="true"] {
+	background: var(--variant-studio-accent-soft, #f9f5f1);
+}
+
+/* ---------- Classic: square corners, thin lines, table-like rows, serif type. ---------- */
+.variant-studio-tile--classic .variant-studio-tile,
+.variant-studio-tile--classic .variant-studio-tile__title,
+.variant-studio-tile--classic .variant-studio-sheet {
+	font-family: Georgia, "Times New Roman", serif;
+}
+
+.variant-studio-tile--classic .variant-studio-tile {
+	padding: 0;
+	border: 1px solid #c3c4c7;
+	border-top: 3px solid var(--variant-studio-accent, #c8a98a);
+	border-radius: 0;
+	box-shadow: none;
+}
+
+.variant-studio-tile--classic .variant-studio-tile__head {
+	margin: 0;
+	padding: 14px 16px;
+	border-bottom: 1px solid #c3c4c7;
+	background: #fafafa;
+}
+
+.variant-studio-tile--classic .variant-studio-tile__stepper {
+	border: 1px solid #c3c4c7;
+	border-radius: 0;
+}
+
+.variant-studio-tile--classic .variant-studio-tile__qty {
+	align-self: stretch;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0 4px;
+	border-right: 1px solid #c3c4c7;
+	border-left: 1px solid #c3c4c7;
+}
+
+.variant-studio-tile--classic .variant-studio-tile__hint {
+	padding: 10px 16px 0;
+	font-style: italic;
+}
+
+.variant-studio-tile--classic .variant-studio-tile__row {
+	margin: 0;
+	padding: 6px 16px;
+	border-bottom: 1px solid #eee;
+}
+
+.variant-studio-tile--classic .variant-studio-tile__field {
+	min-height: 44px;
+	border-color: #c3c4c7;
+	border-radius: 0;
+}
+
+.variant-studio-tile--classic .variant-studio-tile__thumb,
+.variant-studio-tile--classic .variant-studio-tile__option img,
+.variant-studio-tile--classic .variant-studio-tile__list {
+	border-radius: 0;
+}
+
+.variant-studio-tile--classic .variant-studio-tile__more {
+	margin: 0;
+	padding: 12px 16px;
+	border: 0;
+	border-radius: 0;
+	background: none;
+	color: var(--variant-studio-accent-text, #6b5440);
+	text-align: start;
+	text-decoration: underline;
+}
+
+.variant-studio-tile--classic .variant-studio-tile__cta--accent {
+	border-radius: 0;
+	font-size: 14px;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+}
+
+.variant-studio-tile--classic .variant-studio-sheet {
+	border-top: 3px solid var(--variant-studio-accent, #c8a98a);
+	border-radius: 0;
+}
+
+.variant-studio-tile--classic .variant-studio-sheet__close {
+	border: 1px solid #c3c4c7;
+	border-radius: 0;
+}
+
+.variant-studio-tile--classic .variant-studio-sheet__back {
+	color: var(--variant-studio-accent-text, #6b5440);
+	text-decoration: underline;
+}
+
+.variant-studio-tile--classic .variant-studio-sheet__option,
+.variant-studio-tile--classic .variant-studio-sheet__grid img,
+.variant-studio-tile--classic .variant-studio-sheet__noimg {
+	border-radius: 0;
+}
+
+.variant-studio-tile--classic .variant-studio-sheet__option {
+	border-color: #c3c4c7;
+}

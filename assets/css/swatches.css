@@ -1,0 +1,89 @@
+/* Variation Tiles – swatches. Presets set --variant-studio-* custom properties on the group (validated server side). */
+.variant-studio-select-hidden {
+	display: none !important;
+}
+
+.variant-studio-swatches {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--variant-studio-gap, 8px);
+	margin: 0 0 8px;
+}
+
+.variant-studio-swatches[hidden] {
+	display: none;
+}
+
+.variant-studio-swatches .variant-studio-swatch {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: max(44px, var(--variant-studio-size, 44px));
+	min-height: max(44px, var(--variant-studio-size, 44px));
+	margin: 0;
+	padding: 4px 12px;
+	border: var(--variant-studio-border-width, 1px) solid var(--variant-studio-border-color, #c3c4c7);
+	border-radius: var(--variant-studio-radius, 6px);
+	background: var(--variant-studio-background, #fff);
+	color: var(--variant-studio-text-color, #1d2327);
+	font: inherit;
+	line-height: 1.2;
+	text-transform: none;
+	letter-spacing: normal;
+	cursor: pointer;
+}
+
+/* Visual swatches keep a visible name: choice never relies on color or image alone. */
+.variant-studio-swatches .variant-studio-swatch--color,
+.variant-studio-swatches .variant-studio-swatch--image {
+	flex-direction: column;
+	gap: 4px;
+	padding: 4px;
+}
+
+.variant-studio-swatch--color .variant-studio-swatch__label,
+.variant-studio-swatch--image .variant-studio-swatch__label {
+	font-size: 0.8em;
+}
+
+.variant-studio-swatches .variant-studio-swatch:hover {
+	border-color: var(--variant-studio-selected-color, #1d2327);
+}
+
+.variant-studio-swatches .variant-studio-swatch:focus-visible {
+	outline: 2px solid var(--variant-studio-selected-color, #2271b1);
+	outline-offset: 2px;
+}
+
+.variant-studio-swatches .variant-studio-swatch.is-selected {
+	border-color: var(--variant-studio-selected-color, #1d2327);
+	box-shadow: inset 0 0 0 1px var(--variant-studio-selected-color, #1d2327);
+}
+
+.variant-studio-swatches .variant-studio-swatch.is-unavailable {
+	opacity: 0.45;
+	cursor: not-allowed;
+	text-decoration: line-through;
+}
+
+.variant-studio-swatch__color {
+	display: inline-flex;
+	width: calc(var(--variant-studio-size, 44px) - 10px);
+	height: calc(var(--variant-studio-size, 44px) - 10px);
+	border-radius: calc(var(--variant-studio-radius, 6px) * 0.7);
+	box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15);
+}
+
+.variant-studio-swatches .variant-studio-swatch__image {
+	width: calc(var(--variant-studio-size, 44px) - 10px);
+	height: calc(var(--variant-studio-size, 44px) - 10px);
+	max-width: none;
+	object-fit: cover;
+	border-radius: calc(var(--variant-studio-radius, 6px) * 0.7);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.variant-studio-swatches .variant-studio-swatch {
+		transition: border-color 0.15s ease, box-shadow 0.15s ease;
+	}
+}

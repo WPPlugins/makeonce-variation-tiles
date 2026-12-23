@@ -1,0 +1,831 @@
+# Copyright (C) 2026 MakeOnce
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MakeOnce Variation Tiles and Swatches for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/makeonce-variation-tiles\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-17T16:13:21+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: makeonce-variation-tiles\n"
+
+#. Plugin Name of the plugin
+#: makeonce-variation-tiles.php
+msgid "MakeOnce Variation Tiles and Swatches for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: makeonce-variation-tiles.php
+msgid "A tile with pieces to choose a variant for each piece, or variation swatches, for WooCommerce variable products."
+msgstr ""
+
+#. Author of the plugin
+#: makeonce-variation-tiles.php
+msgid "MakeOnce"
+msgstr ""
+
+#. Author URI of the plugin
+#: makeonce-variation-tiles.php
+msgid "https://makeonce.pl/"
+msgstr ""
+
+#. translators: 1: required PHP version, 2: current PHP version.
+#: makeonce-variation-tiles.php:50
+#, php-format
+msgid "Variation Tiles requires PHP %1$s or newer. Your server runs PHP %2$s. The plugin is not running."
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:75
+#: src/Admin/ProductPanel.php:296
+#: src/Admin/Screen.php:211
+#: src/Admin/SettingsPage.php:157
+msgid "Text button"
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:76
+#: src/Admin/ProductPanel.php:297
+#: src/Admin/Screen.php:212
+#: src/Admin/SettingsPage.php:158
+msgid "Color"
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:77
+#: src/Admin/ProductPanel.php:298
+#: src/Admin/ProductPanel.php:327
+#: src/Admin/Screen.php:213
+#: src/Admin/SettingsPage.php:159
+msgid "Image"
+msgstr ""
+
+#. translators: %s: swatch type of the plugin settings, e.g. "Text button".
+#: src/Admin/AttributeSwatches.php:82
+#, php-format
+msgid "Use plugin default (%s)"
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:99
+msgid "How the values of this attribute look on product pages. A product can still use its own type. Set colors and images in \"Configure terms\"."
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:108
+#: src/Admin/AttributeSwatches.php:122
+msgid "Variation Tiles swatch type"
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:194
+#: src/Admin/AttributeSwatches.php:213
+msgid "Swatch color"
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:196
+#: src/Admin/AttributeSwatches.php:216
+msgid "Swatch image"
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:246
+msgid "Choose image"
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:256
+msgid "Used on every product with this value, unless the product sets its own. The color is used when the swatch type is \"Color\", the image when it is \"Image\". Leave empty to keep the standard button."
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:303
+msgid "The swatch is not valid, so the value was not added."
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:352
+msgid "The swatch was not saved. The previous swatch is kept."
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:382
+#: src/Admin/AttributeSwatches.php:386
+msgid "Swatch"
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:411
+msgid "Not set"
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:435
+#: src/Admin/StylePreview.php:57
+msgid "Choose swatch image"
+msgstr ""
+
+#: src/Admin/AttributeSwatches.php:436
+#: src/Admin/StylePreview.php:58
+msgid "Use this image"
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: src/Admin/Messages.php:29
+#, php-format
+msgid "Label is longer than %d characters."
+msgstr ""
+
+#: src/Admin/Messages.php:32
+msgid "Color must be a hex value such as #1a2b3c."
+msgstr ""
+
+#: src/Admin/Messages.php:35
+msgid "Image must be the ID of an image in the media library."
+msgstr ""
+
+#: src/Admin/Messages.php:38
+msgid "Unknown swatch type."
+msgstr ""
+
+#: src/Admin/Messages.php:41
+msgid "Invalid option."
+msgstr ""
+
+#: src/Admin/Messages.php:44
+msgid "The form was cut off by the server limit (max_input_vars). Variation Tiles settings were not saved and the previous configuration is kept. Other product fields may have been cut off too. Ask your host to raise max_input_vars."
+msgstr ""
+
+#: src/Admin/Messages.php:47
+msgid "Too many entries."
+msgstr ""
+
+#: src/Admin/Messages.php:50
+msgid "Invalid data."
+msgstr ""
+
+#. translators: 1: field path, 2: error message.
+#: src/Admin/Messages.php:56
+#, php-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: src/Admin/Preview.php:53
+#: src/Admin/Preview.php:67
+msgid "Learn more about Variation Tiles Pro (opens in a new tab)"
+msgstr ""
+
+#: src/Admin/Preview.php:53
+msgid "Learn more"
+msgstr ""
+
+#: src/Admin/Preview.php:64
+#: src/Admin/Preview.php:67
+msgid "PRO"
+msgstr ""
+
+#: src/Admin/Preview.php:101
+#: src/Admin/Preview.php:144
+msgid "Offer tiles"
+msgstr ""
+
+#: src/Admin/Preview.php:104
+msgid "1, 2, 3 or 4+ item tiles with the price per item for this product."
+msgstr ""
+
+#: src/Admin/Preview.php:120
+msgid "Want bigger orders?"
+msgstr ""
+
+#: src/Admin/Preview.php:121
+msgid "Offer tiles, buy X get Y, quantity discounts and campaigns are available in Variation Tiles Pro, a separate plugin."
+msgstr ""
+
+#: src/Admin/Preview.php:122
+msgid "See Pro features"
+msgstr ""
+
+#: src/Admin/Preview.php:134
+msgid "Variation Tiles Pro"
+msgstr ""
+
+#: src/Admin/Preview.php:135
+msgid "A separate add-on for this plugin. Everything below is a preview: nothing here is saved, charged or applied to your store."
+msgstr ""
+
+#: src/Admin/Preview.php:137
+msgid "Learn more about Variation Tiles Pro"
+msgstr ""
+
+#: src/Admin/Preview.php:141
+msgid "Example only, not live data."
+msgstr ""
+
+#: src/Admin/Preview.php:145
+msgid "Customers pick 1, 2, 3 or 4+ items in one click, with the price per item on each tile."
+msgstr ""
+
+#: src/Admin/Preview.php:149
+msgid "Buy X get Y"
+msgstr ""
+
+#: src/Admin/Preview.php:150
+msgid "Offers such as buy 2, get the 3rd free, checked again in the cart."
+msgstr ""
+
+#: src/Admin/Preview.php:151
+msgid "Buy 2, get 1 free: the cheapest item is free."
+msgstr ""
+
+#: src/Admin/Preview.php:154
+msgid "Campaigns"
+msgstr ""
+
+#: src/Admin/Preview.php:155
+msgid "Schedule offers for a date range. They start and end on their own."
+msgstr ""
+
+#: src/Admin/Preview.php:156
+msgid "Winter sale"
+msgstr ""
+
+#: src/Admin/Preview.php:159
+msgid "Pricing engine"
+msgstr ""
+
+#: src/Admin/Preview.php:160
+msgid "Quantity tiers and fixed bundle prices, calculated on the server and working with WooCommerce coupons."
+msgstr ""
+
+#: src/Admin/Preview.php:164
+#: src/Admin/SettingsPage.php:243
+msgid "More tile styles"
+msgstr ""
+
+#: src/Admin/Preview.php:165
+msgid "Luxury, Bold, Soft and Natural tile styles, plus your own."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:57
+#: src/Admin/SettingsPage.php:53
+#: src/Admin/SettingsPage.php:54
+msgid "Variation Tiles"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:73
+#: src/Admin/ProductPanel.php:255
+#: src/Admin/Screen.php:219
+#: src/Admin/SettingsPage.php:105
+#: src/Admin/SettingsPage.php:217
+msgid "Swatches"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:77
+msgid "Attributes"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:83
+msgid "Bundles and promotions"
+msgstr ""
+
+#. translators: %s: plugin names.
+#: src/Admin/ProductPanel.php:177
+#, php-format
+msgid "Another swatches plugin is active (%s). Variation Tiles is set to show its swatches; deactivate the other plugin if both appear."
+msgstr ""
+
+#. translators: %s: plugin names.
+#: src/Admin/ProductPanel.php:180
+#, php-format
+msgid "Another swatches plugin is active (%s). Variation Tiles will not show swatches while it is active. You can deactivate it or change this in WooCommerce > Variation Tiles."
+msgstr ""
+
+#. translators: 1: number of fields, 2: max_input_vars value.
+#: src/Admin/ProductPanel.php:195
+#, php-format
+msgid "This tab sends about %1$d fields and the server accepts %2$d in total (max_input_vars). If the form is cut off, Variation Tiles will not save and will keep the previous configuration. Ask your host to raise max_input_vars."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:201
+msgid "Swatches on this product"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:204
+#: src/Admin/ProductPanel.php:253
+msgid "Use global settings"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:205
+msgid "Enabled"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:206
+msgid "Disabled"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:209
+msgid "Global settings: WooCommerce > Variation Tiles."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:219
+#: src/Admin/ProductPanel.php:264
+msgid "Use global style"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:227
+#: src/Admin/SettingsPage.php:180
+msgid "Swatch style"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:250
+msgid "Display on this product"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:254
+#: src/Admin/SettingsPage.php:216
+msgid "Tile with pieces"
+msgstr ""
+
+#. translators: 1: number of variations, 2: maximum number of variations in the tile.
+#: src/Admin/ProductPanel.php:262
+#, php-format
+msgid "This product has %1$d variations. Where the tile would be used, it shows swatches instead (the tile supports up to %2$d variations)."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:273
+#: src/Admin/SettingsPage.php:235
+#: src/Admin/SettingsPage.php:236
+msgid "Tile style"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:290
+msgid "Add attributes used for variations and save the product to configure swatches."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:295
+msgid "Global default"
+msgstr ""
+
+#. translators: %s: swatch type set on the global attribute, e.g. "Color".
+#: src/Admin/ProductPanel.php:313
+#, php-format
+msgid "Inherit (from attribute: %s)"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:324
+msgid "Value"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:325
+msgid "Label (optional)"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:326
+msgid "Color (#hex)"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:346
+msgid "Choose"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:352
+msgid "Empty fields use the color or image set on the attribute value (Products > Attributes). Fill a field to use another one in this product only; clear it to use the attribute again."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:403
+msgid "Set in this product"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:407
+msgid "From attribute"
+msgstr ""
+
+#. translators: %d: number of skipped swatch entries.
+#: src/Admin/ProductPanel.php:477
+#, php-format
+msgid "Variation Tiles settings were saved. %d entry was skipped because the product no longer has that attribute or value."
+msgid_plural "Variation Tiles settings were saved. %d entries were skipped because the product no longer has those attributes or values."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ProductPanel.php:487
+msgid "Variation Tiles settings were not saved. The previous configuration is kept."
+msgstr ""
+
+#: src/Admin/Screen.php:34
+msgid "Overview"
+msgstr ""
+
+#: src/Admin/Screen.php:38
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Screen.php:44
+msgid "Pro features"
+msgstr ""
+
+#: src/Admin/Screen.php:49
+msgid "Help"
+msgstr ""
+
+#: src/Admin/Screen.php:124
+msgid "Variation Tiles sections"
+msgstr ""
+
+#: src/Admin/Screen.php:158
+msgid "Swatches off"
+msgstr ""
+
+#: src/Admin/Screen.php:164
+msgid "Paused: another swatches plugin is active"
+msgstr ""
+
+#: src/Admin/Screen.php:169
+msgid "Swatches on"
+msgstr ""
+
+#: src/Admin/Screen.php:217
+msgid "Turn variation dropdowns into color, image and button swatches."
+msgstr ""
+
+#. translators: %s: number of variable products.
+#: src/Admin/Screen.php:222
+#, php-format
+msgid "%s published variable product"
+msgid_plural "%s published variable products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Screen.php:223
+msgid "Style in use"
+msgstr ""
+
+#: src/Admin/Screen.php:225
+#: src/Admin/SettingsPage.php:161
+msgid "Default swatch type"
+msgstr ""
+
+#: src/Admin/Screen.php:230
+msgid "Your swatches now"
+msgstr ""
+
+#: src/Admin/Screen.php:233
+msgid "Quick start"
+msgstr ""
+
+#: src/Admin/Screen.php:234
+msgid "Enable swatches and choose a style in Settings."
+msgstr ""
+
+#: src/Admin/Screen.php:234
+msgid "Open Settings"
+msgstr ""
+
+#: src/Admin/Screen.php:235
+msgid "Open a variable product and set colors, images or labels in its Variation Tiles tab."
+msgstr ""
+
+#: src/Admin/Screen.php:235
+msgid "Variable products"
+msgstr ""
+
+#: src/Admin/Screen.php:236
+msgid "View the product in your store: swatches replace the dropdowns."
+msgstr ""
+
+#: src/Admin/Screen.php:250
+msgid "Troubleshooting"
+msgstr ""
+
+#: src/Admin/Screen.php:251
+msgid "No swatches on a product: check that swatches are enabled in Settings and in the product's Variation Tiles tab, and that the attribute is used for variations."
+msgstr ""
+
+#: src/Admin/Screen.php:252
+msgid "Another swatches plugin is active: choose in Settings which plugin shows swatches. Variation Tiles never deactivates other plugins."
+msgstr ""
+
+#: src/Admin/Screen.php:253
+msgid "Quick view or AJAX product forms: developers can load the assets with the variant_studio_enqueue_assets filter. Without it the standard dropdown keeps working."
+msgstr ""
+
+#: src/Admin/Screen.php:254
+msgid "Settings of a product with many values are not saved: the server limit max_input_vars may be too low. Ask your host to raise it."
+msgstr ""
+
+#: src/Admin/Screen.php:256
+msgid "Support"
+msgstr ""
+
+#: src/Admin/Screen.php:257
+msgid "Support forum on WordPress.org"
+msgstr ""
+
+#. translators: 1: plugin version, 2: WooCommerce version.
+#: src/Admin/Screen.php:259
+#, php-format
+msgid "Variation Tiles %1$s · WooCommerce %2$s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:93
+msgid "Settings were not saved. The previous configuration is kept."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:149
+msgid "Enable Variation Tiles"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:151
+msgid "Use Variation Tiles on variable products by default"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:152
+msgid "Off: the native WooCommerce variation form."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:167
+msgid "With \"Text button\", an attribute whose values each have their own variation photo shows these photos automatically."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:170
+msgid "Do not show Variation Tiles swatches while another swatches plugin is active"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:171
+msgid "Show Variation Tiles swatches (deactivate the other plugin if both appear)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:173
+msgid "Other swatches plugins"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:191
+msgid "Selection color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:193
+msgid "Optional hex color of the selected swatch and of the tile frame. Leave empty to use the style color."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:196
+msgid "Data on uninstall"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:198
+msgid "Delete Variation Tiles data when the plugin is deleted"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:199
+msgid "Removes these settings and the swatch settings of all products. Products, variations, attributes and images are not changed. Off by default: data is kept."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:216
+msgid "Number of pieces and a variant choice for each piece, list with photos."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:217
+msgid "Buttons, colors or images next to the attribute fields."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:220
+#: src/Admin/SettingsPage.php:221
+msgid "Variant choice display"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:226
+msgid "(default)"
+msgstr ""
+
+#. translators: %d: maximum number of variations shown in the tile.
+#: src/Admin/SettingsPage.php:231
+#, php-format
+msgid "Products with more than %d variations always show swatches."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:242
+#: src/Admin/SettingsPage.php:254
+msgid "Used by the tile with pieces."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:243
+msgid "Bold, Soft and more tile styles."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:246
+msgid "Like the theme"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:247
+msgid "In the selection color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:250
+msgid "Add to cart button"
+msgstr ""
+
+#: src/Admin/StylePreview.php:87
+msgid "Navy"
+msgstr ""
+
+#: src/Admin/StylePreview.php:90
+msgid "Preview only. Changes are applied after saving."
+msgstr ""
+
+#: src/Config/Store.php:156
+#: src/Config/Store.php:181
+msgid "Minimal"
+msgstr ""
+
+#: src/Config/Store.php:157
+#: src/Config/Store.php:182
+msgid "Modern"
+msgstr ""
+
+#: src/Config/Store.php:158
+msgid "Classic"
+msgstr ""
+
+#. translators: %s: product name with the variant.
+#: src/Frontend/Cart.php:167
+#, php-format
+msgid "There is not enough stock of %s for the chosen number of pieces."
+msgstr ""
+
+#: src/Frontend/Cart.php:246
+#: src/Frontend/Cart.php:275
+#: src/Frontend/Cart.php:286
+#: src/Frontend/Cart.php:318
+#: src/Frontend/Cart.php:322
+#: src/Frontend/Cart.php:568
+msgid "These pieces cannot be added to the cart."
+msgstr ""
+
+#: src/Frontend/Cart.php:249
+msgid "These pieces are already in your cart."
+msgstr ""
+
+#: src/Frontend/Cart.php:255
+#: src/Frontend/Cart.php:278
+msgid "Choose a variant for each piece and try again."
+msgstr ""
+
+#: src/Frontend/Cart.php:338
+#: src/Frontend/Cart.php:353
+msgid "Nothing was added to the cart. Please check the pieces and try again."
+msgstr ""
+
+#. translators: %s: product name with the variant.
+#: src/Frontend/Cart.php:591
+#: src/Frontend/Cart.php:668
+#, php-format
+msgid "%s cannot be bought right now."
+msgstr ""
+
+#. translators: %s: product name with the variant.
+#: src/Frontend/Cart.php:602
+#, php-format
+msgid "Choose a valid option of %s."
+msgstr ""
+
+#. translators: %s: product name with the variant.
+#: src/Frontend/Cart.php:647
+#, php-format
+msgid "Only one piece of %s can be bought per order."
+msgstr ""
+
+#. translators: 1: maximum number of pieces, 2: product name with the variant.
+#: src/Frontend/Cart.php:660
+#: src/Frontend/Cart.php:677
+#, php-format
+msgid "You can buy at most %1$d piece of %2$s."
+msgid_plural "You can buy at most %1$d pieces of %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Frontend/Cart.php:819
+msgid "The product options have changed. Reload the page and choose the pieces again."
+msgstr ""
+
+#: src/Frontend/Tile.php:371
+msgid "Choose an option"
+msgstr ""
+
+#. translators: %s: attribute label, e.g. "Size".
+#: src/Frontend/Tile.php:373
+#, php-format
+msgid "Choose %s first"
+msgstr ""
+
+#: src/Frontend/Tile.php:374
+msgid "Choose a variant for each piece."
+msgstr ""
+
+#: src/Frontend/Tile.php:375
+msgid "Each piece goes to the cart in the chosen variant."
+msgstr ""
+
+#. translators: %d: most different variants in one click (50).
+#: src/Frontend/Tile.php:377
+#, php-format
+msgid "You can add up to %d different variants at once."
+msgstr ""
+
+#: src/Frontend/Tile.php:378
+msgid "This variant cannot be added right now. Please try again."
+msgstr ""
+
+#. translators: %s: price.
+#: src/Frontend/Tile.php:380
+#, php-format
+msgid "from %s"
+msgstr ""
+
+#. translators: %d: piece number.
+#: src/Frontend/Tile.php:382
+#, php-format
+msgid "Remove piece %d"
+msgstr ""
+
+#: src/Frontend/Tile.php:383
+msgid "Price of one piece"
+msgstr ""
+
+#. translators: %s: attribute label, e.g. "Color". Title of the bottom sheet on phones.
+#: src/Frontend/Tile.php:385
+#, php-format
+msgid "Choose %s"
+msgstr ""
+
+#. translators: %s: attribute label of the previous step, e.g. "Size".
+#: src/Frontend/Tile.php:387
+#, php-format
+msgid "Back to %s"
+msgstr ""
+
+#: src/Frontend/Tile.php:388
+msgid "Close"
+msgstr ""
+
+#: src/Frontend/Tile.php:402
+msgid "Choose variants and number of pieces"
+msgstr ""
+
+#: src/Frontend/Tile.php:403
+msgid "Pieces"
+msgstr ""
+
+#: src/Frontend/Tile.php:407
+msgid "Fewer pieces"
+msgstr ""
+
+#: src/Frontend/Tile.php:409
+msgid "More pieces"
+msgstr ""
+
+#: src/Frontend/Tile.php:412
+msgid "Choose a variant for each piece"
+msgstr ""
+
+#: src/Frontend/Tile.php:414
+msgid "+ Choose another piece"
+msgstr ""
+
+#: src/Plugin.php:122
+msgid "Variation Tiles requires WooCommerce. Install and activate WooCommerce to use it."
+msgstr ""
+
+#. translators: %s: minimum WooCommerce version.
+#: src/Plugin.php:126
+#, php-format
+msgid "Variation Tiles requires WooCommerce %s or newer."
+msgstr ""
+
+#. translators: %s: minimum WordPress version.
+#: src/Plugin.php:130
+#, php-format
+msgid "Variation Tiles requires WordPress %s or newer."
+msgstr ""
+
+#. translators: %d: number of pieces.
+#: assets/js/tile.js:61
+#, js-format
+msgid "%d piece"
+msgid_plural "%d pieces"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: maximum number of pieces of one variant.
+#: assets/js/tile.js:69
+#, js-format
+msgid "You can add at most %d piece of this variant."
+msgid_plural "You can add at most %d pieces of this variant."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: minimum number of pieces of one variant.
+#: assets/js/tile.js:77
+#, js-format
+msgid "Choose at least %d piece of this variant."
+msgid_plural "Choose at least %d pieces of this variant."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of pieces.
+#: assets/js/tile.js:94
+#, js-format
+msgid "Total for %d piece"
+msgid_plural "Total for %d pieces"
+msgstr[0] ""
+msgstr[1] ""
